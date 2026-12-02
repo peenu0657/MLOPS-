@@ -1,5 +1,4 @@
 # MLOPS-
-this repo consists of my whole journey towards the mlops career 
 
 # Day 1: Introduction to MLOps
 
